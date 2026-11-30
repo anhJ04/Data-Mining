@@ -4,7 +4,7 @@
 
 - **Họ và tên:** Nguyễn Thanh Trọng
 - **MSSV:** 24127136
-- **Link Jupyter Book:** _(Bổ sung sau khi triển khai)_
+- **Link Jupyter Book:** https://anhj04.github.io/Data-Mining/
 
 ## 2. Giới thiệu đồ án
 
