@@ -13,34 +13,34 @@ Mục tiêu là tìm hiểu đặc điểm dữ liệu, xử lý các vấn đ�
 
 ### Phần (a) – Dữ liệu dạng bảng
 
-**Dataset:** Credit Card Fraud Detection.
+**Dataset:** Credit Card Fraud Detection (100.000 giao dịch, nhãn `is_fraud`).
 
-- `01_EDA_tabular.ipynb`: Phân tích khám phá dữ liệu, thống kê mô tả và trực quan hóa.
-- `02_preprocessing_tabular.ipynb`: Xây dựng pipeline tiền xử lý, xử lý dữ liệu thiếu, ngoại lệ, mã hóa và chuẩn hóa thuộc tính.
+- `01_EDA_tabular.ipynb`: Khảo sát chất lượng dữ liệu, phân phối các thuộc tính, tương quan, giá trị thiếu và mất cân bằng lớp.
+- `02_preprocessing_tabular.ipynb`: Điền khuyết (Mean, Median, Mode, KNN, MICE), phát hiện ngoại lai đa phương pháp, chuẩn hóa, mã hóa thuộc tính phân loại, kiểm tra đa cộng tuyến (VIF), xây dựng pipeline và đánh giá mô hình Random Forest / Logistic Regression bằng Stratified Cross-Validation.
 
 ### Phần (b) – Dữ liệu ảnh
 
-**Dataset:** Flower Classification.
+**Dataset:** Flower Classification (14 lớp, 13.642 ảnh).
 
-- `04_EDA_image.ipynb`: Khám phá tập dữ liệu ảnh, phân tích phân bố lớp, kích thước và đặc trưng ảnh.
-- `05_preprocessing_image.ipynb`: Triển khai các kỹ thuật tiền xử lý ảnh và đánh giá tác động thông qua các chỉ số định lượng và mô hình phân loại.
+- `04_EDA_image.ipynb`: Phân phối giá trị pixel, mất cân bằng lớp, phát hiện ảnh trùng lặp bằng pHash, phân tích độ sáng và độ tương phản.
+- `05_preprocessing_image.ipynb`: Thay đổi kích thước và đo độ mất mát thông tin (SSIM, PSNR), chuyển đổi không gian màu kết hợp PCA, chuẩn hóa pixel và kiểm định KS, tăng cường dữ liệu, giảm chiều bằng PCA, phát hiện cạnh và kiểm định ANOVA.
 
 ## Cấu trúc đồ án
 
-| Thư mục / Tệp      | Nội dung                      |
-| ------------------ | ----------------------------- |
-| `book/`            | Các notebook và báo cáo       |
-| `data/raw/`        | Dữ liệu gốc                   |
-| `data/processed/`  | Dữ liệu sau tiền xử lý        |
-| `requirements.txt` | Các thư viện cần thiết        |
-| `report.md`        | Tổng kết và thảo luận kết quả |
+| Thư mục / Tệp      | Nội dung                         |
+| ------------------ | -------------------------------- |
+| `book/`            | Các notebook và báo cáo tổng kết |
+| `book/report.md`   | Tổng kết và thảo luận kết quả    |
+| `data/raw/`        | Dữ liệu gốc                      |
+| `data/processed/`  | Dữ liệu sau tiền xử lý           |
+| `requirements.txt` | Các thư viện cần thiết           |
 
 ## Hướng dẫn thực hiện
 
 1. Cài đặt các thư viện trong `requirements.txt`.
-2. Tải dữ liệu theo hướng dẫn tại README ở thư mục gốc.
-3. Chạy lần lượt các cell hoặc sử dụng chức năng **Run All** để thực hiện toàn bộ quy trình.
+2. Dữ liệu bảng (`fraud_sample.csv`) đã có sẵn trong `data/raw/`. Dữ liệu ảnh được tự động tải về khi chạy `04_EDA_image.ipynb`; chi tiết xem README ở thư mục gốc.
+3. Chạy lần lượt các notebook theo thứ tự `01` → `02` → `04` → `05`, sử dụng chức năng **Run All** để thực hiện toàn bộ quy trình.
 
 ## Kết quả
 
-Các kết quả phân tích, biểu đồ, ma trận dữ liệu và đánh giá thực nghiệm được trình bày trực tiếp trong từng notebook. Phần tổng kết và thảo luận được trình bày tại [Report](report.md).
+Các kết quả phân tích, biểu đồ, ma trận tương quan, ma trận nhầm lẫn và đánh giá thực nghiệm được trình bày trực tiếp trong từng notebook. Phần tổng kết và thảo luận được trình bày tại [Report](report.md).
