@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: Data Preprocessing
+  authors:
+    - name: Nguyễn Thanh Trọng
+  toc:
+    - file: index.md
+    - file: 01_EDA_tabular.ipynb
+    - file: 02_preprocessing_tabular.ipynb
+    - file: 04_EDA_image.ipynb
+    - file: 05_preprocessing_image.ipynb
+    - file: report.md
+site:
+  template: book-theme
